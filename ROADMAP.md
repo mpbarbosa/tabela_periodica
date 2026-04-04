@@ -4,7 +4,7 @@ This document tracks planned features and improvements for **tabela_periodica**.
 
 ---
 
-## v1.0.0 ✅ Released — April 2026
+## v1.0.1 ✅ Released — April 2026
 
 - [x] Full 118-element periodic table with CSS Grid layout
 - [x] F-block rows (lanthanides / actinides) with visual gap

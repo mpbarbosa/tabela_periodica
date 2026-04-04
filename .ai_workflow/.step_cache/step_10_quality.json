@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "fileScores": {
+    "src/data/elements.ts": {
+      "score": 100,
+      "issueCount": 0,
+      "lastAnalyzed": "2026-04-04T14:35:28.572Z"
+    },
+    "src/store/useElementStore.ts": {
+      "score": 100,
+      "issueCount": 0,
+      "lastAnalyzed": "2026-04-04T14:35:28.572Z"
+    },
+    "src/types/element.ts": {
+      "score": 100,
+      "issueCount": 0,
+      "lastAnalyzed": "2026-04-04T14:35:28.572Z"
+    },
+    "vite.config.ts": {
+      "score": 100,
+      "issueCount": 0,
+      "lastAnalyzed": "2026-04-04T14:35:28.572Z"
+    }
+  }
+}

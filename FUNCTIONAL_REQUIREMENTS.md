@@ -1,7 +1,7 @@
 # Functional Requirements: tabela_periodica
 
 **Project:** tabela_periodica
-**Version:** 1.0.0
+**Version:** 1.0.1
 **Date:** April 2026
 **Status:** Active
 

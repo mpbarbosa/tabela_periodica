@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "partitionIndex": 1,
+  "totalPartitions": 5,
+  "filesHash": "481fff03",
+  "partitionLabels": [
+    "src/data, src/store, src/types, vite.config.ts",
+    "src",
+    "src/components, package-lock.json",
+    "package.json, tsconfig.app.json, tsconfig.json, tsconfig.node.json, postcss.config.js",
+    "tailwind.config.js"
+  ],
+  "updatedAt": "2026-04-04T14:35:28.573Z"
+}
